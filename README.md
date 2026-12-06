@@ -1,60 +1,85 @@
-# Kirpal Singh
+<a href="https://kirpalsingh225.github.io/kirpal-portfolio/">
+  <img src="assets/banner.png" width="100%" alt="Kirpal Singh — AI Engineer. Agents. Voice. Useful AI. Custom copper and lavender ribbon artwork on midnight navy." />
+</a>
 
-### AI engineer building conversational products and the systems behind them.
+<p align="center">
+  <a href="https://kirpalsingh225.github.io/kirpal-portfolio/"><strong>PORTFOLIO</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/kirpal-singh22/"><strong>LINKEDIN</strong></a> &nbsp; · &nbsp;
+  <a href="mailto:kirpalsingh2252002@gmail.com"><strong>EMAIL</strong></a> &nbsp; · &nbsp;
+  <a href="https://kirpalsingh225.github.io/kirpal-portfolio/Kirpal-Singh-Resume.pdf"><strong>RESUME</strong></a>
+</p>
 
-I work on tool-using agents, real-time voice, and applied machine learning. Currently at **SLRI Solutions**, previously a **Machine Learning Intern at AMD**.
+<br />
 
-[Portfolio](https://kirpalsingh225.github.io/kirpal-portfolio/) · [LinkedIn](https://www.linkedin.com/in/kirpal-singh22/) · [Email](mailto:kirpalsingh2252002@gmail.com) · [Resume](https://kirpalsingh225.github.io/kirpal-portfolio/Kirpal-Singh-Resume.pdf)
+## A little intelligence. A lot of intention.
 
-## Selected work
+I'm **Kirpal**, an AI engineer who likes turning promising models into products people can use. I build **tool-using agents**, **real-time voice experiences**, and the backend systems that connect them.
 
-### [Folio](https://github.com/kirpalsingh225/Folio/tree/feature/kirpal)
+**Now:** AI Engineer at **SLRI Solutions** &nbsp; / &nbsp; **Before:** ML Intern at **AMD**
 
-A connected portfolio workspace with an AI assistant that can analyze holdings, explore scenarios, research the web with citations, and prepare changes for user approval.
+Beyond engineering, I enjoy video editing with **Alight Motion**. Different medium, same attention to the details.
 
-- Streaming conversations with **12 account-scoped tools** and deterministic portfolio calculations.
-- Broker adapters, CSV imports, Google sign-in, Supabase persistence, and Telegram integration.
-- Optional browser inference with WebLLM.
+<br />
 
-**Python · FastAPI · PostgreSQL · React · TypeScript**
+## Things I've built
 
-### [ConjunctiScan](https://github.com/kirpalsingh225/Detection-of-Anemia-Using-Conjuctiva-Images)
+<a href="https://github.com/kirpalsingh225/Folio/tree/feature/kirpal">
+  <img src="assets/folio.svg" width="100%" alt="Folio — a connected portfolio assistant built with Python, FastAPI, and PostgreSQL." />
+</a>
 
-Computer vision research exploring anemia classification from conjunctiva images. The public repository covers data ingestion, preprocessing, model training, and evaluation on a **4,262-image dataset**.
+**One workspace for portfolio questions and useful answers.** Streaming chat with **12 account-scoped tools**, deterministic financial calculations, source-linked web research, and user approval for proposed changes. Broker adapters, Google sign-in, Supabase, Telegram, and optional WebLLM browser inference bring the experience together.
 
-**Python · TensorFlow · OpenCV · scikit-learn**
+[Explore Folio](https://github.com/kirpalsingh225/Folio/tree/feature/kirpal) · [Read the case study](https://kirpalsingh225.github.io/kirpal-portfolio/#work)
 
-### [Personal portfolio](https://kirpalsingh225.github.io/kirpal-portfolio/)
+<br />
 
-Project case studies, engineering decisions, and professional experience in a responsive editorial site. Built with Astro and deployed through GitHub Actions to GitHub Pages.
+<a href="https://github.com/kirpalsingh225/Detection-of-Anemia-Using-Conjuctiva-Images">
+  <img src="assets/conjunctiscan.svg" width="100%" alt="ConjunctiScan — computer vision research using a 4,262-image conjunctiva dataset." />
+</a>
 
-[Source](https://github.com/kirpalsingh225/kirpal-portfolio/tree/feature/kirpal) · **Astro · TypeScript · GitHub Actions**
+**Exploring anemia classification from conjunctiva images.** A public research pipeline covering ingestion, preprocessing, model training, and evaluation. Built with **Python, TensorFlow, OpenCV, and scikit-learn**.
 
-## What I build at work
+[Explore the research](https://github.com/kirpalsingh225/Detection-of-Anemia-Using-Conjuctiva-Images)
 
-**SLRI Solutions · AI Engineer**  
-Real-time meeting assistants and voice interviewers, with project-grounded chat, transcripts, summaries, reviewed actions, and background processing. My work includes **Guidant & Nova** and **WiseExit**.
+<br />
 
-**AMD · Machine Learning Intern**  
-Computer vision and display-quality automation, including a MobileNet tearing detector trained on **25,000 image patches**, achieving **89% test accuracy**.
+<a href="https://kirpalsingh225.github.io/kirpal-portfolio/">
+  <img src="assets/portfolio.svg" width="100%" alt="Selected work — visit Kirpal Singh's live portfolio for project case studies and engineering decisions." />
+</a>
 
-[Read the project case studies](https://kirpalsingh225.github.io/kirpal-portfolio/#work)
+[Visit the portfolio](https://kirpalsingh225.github.io/kirpal-portfolio/) · [View the source](https://github.com/kirpalsingh225/kirpal-portfolio/tree/feature/kirpal)
 
-## Toolkit
+<br />
 
-| Focus | Technologies |
-| --- | --- |
-| Agents & language models | LangChain, LangGraph, RAG, tool calling, Gemini Live, Vertex AI |
-| Backend & data | Python, FastAPI, PostgreSQL, Redis, WebSockets, background workers |
-| Machine learning | TensorFlow, scikit-learn, OpenCV, MLflow, Hugging Face |
-| Interfaces & delivery | React, TypeScript, Docker, GitHub Actions, AWS, Google Cloud |
+## Behind the work
 
-## A little more
+| Where | What I've worked on |
+| :--- | :--- |
+| **SLRI Solutions**<br />AI Engineer | **Guidant & Nova:** meeting assistants, live voice, project-grounded chat, transcripts, summaries, and reviewed actions. **WiseExit:** conversational interviewing and background insight pipelines. |
+| **AMD**<br />Machine Learning Intern | Computer vision and display-quality automation. Trained a MobileNet tearing detector on **25,000 image patches**, achieving **89% test accuracy**. |
 
-- Master's in AI & Machine Learning, **VIT Bhopal** · **8.97/10 CGPA**.
-- [Contributed to LangChain documentation](https://github.com/langchain-ai/docs/pull/2182) on streaming human-in-the-loop interrupts.
-- Outside engineering, I enjoy video editing with Alight Motion.
+**Open source:** [LangChain documentation contribution](https://github.com/langchain-ai/docs/pull/2182) on streaming human-in-the-loop interrupts.
+
+**Education:** Master's in AI & Machine Learning, VIT Bhopal · **8.97/10 CGPA**.
+
+<br />
+
+## The toolkit
+
+<img src="assets/toolkit.svg" width="390" alt="Python, FastAPI, PostgreSQL, Redis, React, TypeScript, TensorFlow, scikit-learn, Docker, GitHub Actions, AWS, and Google Cloud." />
+
+**Agents & language models** &nbsp; LangChain · LangGraph · RAG · Tool calling · Gemini Live · Vertex AI  
+**Systems & delivery** &nbsp; FastAPI · PostgreSQL · Redis · WebSockets · Background workers · Docker  
+**Machine learning** &nbsp; TensorFlow · scikit-learn · OpenCV · MLflow · Hugging Face
+
+<br />
 
 ---
 
-Interested in AI engineering opportunities and building useful products. [Let's connect](https://www.linkedin.com/in/kirpal-singh22/).
+<p align="center">
+  <strong>Let's build something useful.</strong><br />
+  Exploring AI engineering opportunities and thoughtful product collaborations.<br /><br />
+  <a href="mailto:kirpalsingh2252002@gmail.com">kirpalsingh2252002@gmail.com</a>
+</p>
+
+<!-- Original banner generated for Kirpal Singh; custom project graphics authored for this profile. Toolkit icons: tandpfun/skill-icons (MIT), license in assets/skill-icons-LICENSE.txt. -->
